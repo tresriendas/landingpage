@@ -1,0 +1,32 @@
+<section class="publications" id="publicaciones">
+  <div class="publications__container">
+    <div class="publications__head">
+      <div>
+        <p class="publications__kicker">Publicaciones</p>
+        <h2 class="publications__title">Agenda ecuestre <em>siempre actualizada</em></h2>
+      </div>
+      <a class="btn btn--secondary" href="#publicaciones">Ver todas las publicaciones</a>
+    </div>
+
+    <div class="publications__grid">
+      @for (publication of publications; track publication.title) {
+        <article class="publications__card">
+          <div class="publications__media">
+            <img class="publications__card-image" [src]="publication.image" [alt]="publication.title" loading="lazy" />
+            <span class="publications__date">{{ publication.date }}</span>
+          </div>
+          <div class="publications__card-body">
+            <h3 class="publications__card-title">{{ publication.title }}</h3>
+            <p class="publications__place">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" />
+                <circle cx="12" cy="9.5" r="2.5" />
+              </svg>
+              {{ publication.place }}
+            </p>
+          </div>
+        </article>
+      }
+    </div>
+  </div>
+</section>

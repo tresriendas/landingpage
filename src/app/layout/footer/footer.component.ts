@@ -26,7 +26,7 @@ export class FooterComponent {
   readonly platformLinks = [
     { label: 'Comunidad', href: '#comunidad' },
     { label: 'Servicios', href: '#servicios' },
-    { label: 'Eventos', href: '#eventos' },
+    { label: 'Publicaciones', href: '#publicaciones' },
   ];
 
   readonly companyLinks = [

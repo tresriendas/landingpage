@@ -13,7 +13,7 @@ export class HeaderComponent {
   readonly navLinks = [
     { label: 'Comunidad', href: '#comunidad' },
     { label: 'Servicios', href: '#servicios' },
-    { label: 'Eventos', href: '#eventos' },
+    { label: 'Publicaciones', href: '#publicaciones' },
   ];
 
   toggleMenu(): void {

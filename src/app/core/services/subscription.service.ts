@@ -52,7 +52,7 @@ export class SubscriptionService {
         message: {
           subject: 'Bienvenido/a a Equestris',
           html: `<p>Hola ${firstName || ''},</p>
-<p>¡Gracias por registrarse en Equestris! Le vamos a mantener al tanto de las novedades del mundo ecuestre: eventos, novedades de la comunidad y ofertas de servicios.</p>
+<p>¡Gracias por registrarse en Equestris! Le vamos a mantener al tanto de las novedades del mundo ecuestre: publicaciones, novedades de la comunidad y ofertas de servicios.</p>
 <p>Un saludo,<br/>El equipo de Equestris</p>`,
         },
       }).then(() => undefined);

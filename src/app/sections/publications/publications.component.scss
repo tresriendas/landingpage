@@ -1,24 +1,24 @@
 @use 'mixins' as *;
 @use 'typography' as *;
 
-.events {
+.publications {
   padding-block: 80px;
   background: var(--sand);
 }
 
-.events__container {
+.publications__container {
   @include container;
 }
 
-.events__head {
+.publications__head {
   @include section-head;
 }
 
-.events__kicker {
+.publications__kicker {
   @include kicker-label;
 }
 
-.events__title {
+.publications__title {
   @include section-title;
   margin-top: 12px;
   max-width: 26ch;
@@ -28,14 +28,14 @@
   @include btn(secondary);
 }
 
-.events__grid {
+.publications__grid {
   display: grid;
   grid-template-columns: 1fr;
   gap: 18px;
   margin-top: var(--space-5);
 }
 
-.events__card {
+.publications__card {
   @include card;
   @include card-hover;
   overflow: hidden;
@@ -43,17 +43,17 @@
   flex-direction: column;
 }
 
-.events__media {
+.publications__media {
   position: relative;
 }
 
-.events__card-image {
+.publications__card-image {
   width: 100%;
   height: 205px;
   object-fit: cover;
 }
 
-.events__date {
+.publications__date {
   position: absolute;
   top: 14px;
   left: 14px;
@@ -67,17 +67,17 @@
   text-transform: uppercase;
 }
 
-.events__card-body {
+.publications__card-body {
   padding: 20px;
 }
 
-.events__card-title {
+.publications__card-title {
   @include heading-hero;
   font-size: 22px;
   line-height: 1.15;
 }
 
-.events__place {
+.publications__place {
   display: flex;
   align-items: center;
   gap: 6px;
@@ -96,13 +96,13 @@
 }
 
 @media (min-width: 580px) {
-  .events__grid {
+  .publications__grid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
 @media (min-width: 1100px) {
-  .events__grid {
+  .publications__grid {
     grid-template-columns: repeat(4, 1fr);
   }
 }
